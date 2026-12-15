@@ -1,0 +1,5 @@
+model,accuracy,precision,recall,f1,roc_auc,TN,FP,FN,TP
+Random Forest (metadata),0.9882,0.9874,0.9915,0.9894,0.9991,3403,55,37,4297
+Logistic Regression (TF-IDF text),0.9949,0.9942,0.9965,0.9954,0.9997,3433,25,15,4319
+LSTM (bidirectional),0.9919,0.9901,0.9954,0.9928,0.9996,3415,43,20,4314
+"BERT (bert-base-uncased, 8000 training e-mails)",0.9946,0.9936,0.9968,0.9952,0.9998,3430,28,14,4320
